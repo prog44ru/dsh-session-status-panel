@@ -1,3 +1,5 @@
+English | [Русский](README.ru.md)
+
 # Session status panel for DeepSeek Harness
 
 Adds a compact session list to the left sidebar of DeepSeek Harness, under the New session button and above the Workspaces section.
