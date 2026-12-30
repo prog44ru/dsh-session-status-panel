@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session attention list",
+    "description": "Adds a compact session list to the left sidebar: sessions that need action, are unread, are running, and then the last five recent sessions not shown in the previous groups - in that order, newest first inside each group. Under each title the Workspace name appears in blue and the update time. Click a row to open the session. The pin button keeps the list under the New session button; unpinned, it sits at the top of the Workspaces list and scrolls with it. The list hides itself when there is nothing to show and appears only while the sidebar is expanded. It reads the existing session list and status table, changes no session data, and makes no network requests."
+  }
+}

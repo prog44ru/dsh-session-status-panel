@@ -1,0 +1,43 @@
+{
+  "name": "@user44ru/dsh-session-status-panel",
+  "version": "1.0.0",
+  "description": "Compact left-sidebar list of sessions needing action, unread sessions, running sessions, and recent sessions.",
+  "license": "MIT",
+  "author": "Alex Kosarev",
+  "type": "module",
+  "engines": { "dsh": "^0.4.0-rc.1" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "session", "sidebar"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prog44ru/dsh-session-status-panel.git"
+  },
+  "homepage": "https://github.com/prog44ru/dsh-session-status-panel#readme",
+  "bugs": {
+    "url": "https://github.com/prog44ru/dsh-session-status-panel/issues"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-session-status",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: user44ru-session-status-panel
+      name: '@user44ru/dsh-session-status-panel'
+      config: {}
